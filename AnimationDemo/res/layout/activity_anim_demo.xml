@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/hello_world" />
+
+    <Button
+        android:id="@+id/alpha"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="alpha效果" />
+	<Button
+        android:id="@+id/scale"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="scale效果" />
+	<Button
+        android:id="@+id/translate"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="translate效果" />
+	<Button
+        android:id="@+id/rotate"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="rotate效果" />
+	<ImageView 
+	    android:layout_width="wrap_content"
+	    android:layout_height="wrap_content"
+	    android:id="@+id/iv"
+	    android:src="@drawable/ic_launcher"/>
+</LinearLayout>
